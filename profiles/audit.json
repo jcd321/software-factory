@@ -1,0 +1,11 @@
+{
+    "mode":  "AUDIT_READ_ONLY",
+    "autonomous":  false,
+    "external_providers":  false,
+    "version":  "0.1.0-preview",
+    "additional_budget_usd":  0,
+    "source_write":  false,
+    "owner_approval":  true,
+    "delegation":  true,
+    "shell_execution":  false
+}

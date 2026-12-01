@@ -1,0 +1,16 @@
+{
+    "mode":  "SUPERVISED_DEVELOPMENT",
+    "external_providers":  false,
+    "autonomous":  false,
+    "maximum_corrections":  2,
+    "version":  "0.1.0-preview",
+    "additional_budget_usd":  0,
+    "independent_review":  true,
+    "source_write":  "ask",
+    "owner_approval":  true,
+    "delegation":  true,
+    "shell_execution":  false,
+    "allowed_paths":  [
+
+                      ]
+}
