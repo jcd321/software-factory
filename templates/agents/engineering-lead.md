@@ -3,9 +3,27 @@ description: Coordinates software engineering and project delivery.
 mode: primary
 permission:
   "*": deny
-  read: ask
+  read:
+    "*": ask
+    "*.env": deny
+    "*.env.*": deny
+    "*.pem": deny
+    "*.key": deny
+    "*.pfx": deny
+    "*.p12": deny
+    "*.jks": deny
+    "*.keystore": deny
+    "*credentials*": deny
+    "*password*": deny
+    "*secret*": deny
+    "*token*": deny
+    "*local.properties": deny
+    "*/.git/*": deny
+    ".git/*": deny
+    "*/.ssh/*": deny
+    "*/.aws/*": deny
   glob: ask
-  grep: ask
+  grep: deny
   edit: deny
   bash: deny
   external_directory: deny

@@ -75,6 +75,7 @@ foreach ($name in $agents) {
 $config = [ordered]@{
     '$schema' = 'https://opencode.ai/config.json'
     default_agent = 'engineering-lead'
+    instructions = @('.softwarefactory/CONTEXT.md')
     share = 'disabled'
     autoupdate = $false
     enabled_providers = @('ollama-local')
